@@ -73,3 +73,9 @@ Limitar tentativas de login
 Substituir FTP por SFTP
 
 Monitorar logs
+![Imagem do WhatsApp de 2025-11-08 à(s) 15 21 40_4be893d7](https://github.com/user-attachments/assets/df9cdca3-c605-4bb4-aac8-3f0c01c0480a)
+![Imagem do WhatsApp de 2025-11-25 à(s) 20 12 43_8b6def4b](https://github.com/user-attachments/assets/5847003e-d89c-4936-8a89-95fb882f6952)
+![Imagem do WhatsApp de 2025-11-25 à(s) 20 13 02_2c552403](https://github.com/user-attachments/assets/2259efcc-4df5-4d99-b011-e7ac529b330f)
+
+
+
